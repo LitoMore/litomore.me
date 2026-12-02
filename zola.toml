@@ -39,6 +39,7 @@ timezone = "Asia/Singapore"
 title_separator = "|"
 menu = [
   { url = "about", name = "About" },
+  { url = "projects", name = "Projects" },
   { url = "friends", name = "Friends" },
   { url = "tags", name = "Tags", zh = true },
 ]
