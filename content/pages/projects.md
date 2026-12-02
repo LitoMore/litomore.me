@@ -1,5 +1,6 @@
 +++
 title = "Projects"
+description = "Projects I work on, from Shields.io and Simple Icons to tools for playing Codenames and turning logos into 3D fridge magnets."
 path = "projects"
 
 [extra]

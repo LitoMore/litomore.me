@@ -1,5 +1,6 @@
 +++
 title = "Friends"
+description = "A few friends and their corners of the web, where you'll find Chinese flash fiction, notes on software, and stories from everyday life."
 path = "friends"
 
 [extra]

@@ -1,5 +1,6 @@
 +++
 title = "About"
+description = "I'm LitoMore. I contribute to open source projects like Simple Icons and Shields.io, and I collect games and toys."
 path = "about"
 
 [extra]
