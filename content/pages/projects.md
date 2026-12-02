@@ -16,6 +16,7 @@ no_page_info = true
 
 - [Codenames Cluemate] - An AI agent that gives hints or plays alongside you in Codenames Online
 - [Codenames Pictures] - Play Codenames Online with picture cards
+- [DualSense OBS Overlay] - A DualSense-style OBS overlay for live controller inputs
 - [Gravity Defied Web] - Gravity Defied in the browser: a community WebAssembly port
 
 ### Fun
@@ -28,6 +29,7 @@ no_page_info = true
 [Badge3D]: https://3d.shields.io
 [Codenames Cluemate]: https://github.com/LitoMore/codenames-cluemate
 [Codenames Pictures]: https://github.com/LitoMore/codenames-pictures
+[DualSense OBS Overlay]: https://github.com/LitoMore/dualsense-obs-overlay
 [Gravity Defied Web]: https://litomore.github.io/gravity-defied-web/
 [Shields.io]: https://shields.io
 [Simple Icons 3D]: https://simpleicons.org/3d
