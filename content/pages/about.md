@@ -33,9 +33,9 @@ I also like collecting games and toys. In the future, I'm planning to share my c
 ### About the site
 
 The site is built with [Zola] and the theme is based on [zola-hacker].\
+No JavaScript, no runtime—just HTML and CSS, keeping things lean and static.\
 All deployment process and serve are powered by [Cloudflare].\
-All source code can be found at the GitHub [LitoMore/litomore.me] respository.\
-No JavaScript, no runtime—just HTML and CSS, keeping things lean and static.
+All source code can be found at the GitHub [LitoMore/litomore.me] respository.
 
 ### Copyright
 
