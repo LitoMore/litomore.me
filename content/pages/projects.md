@@ -3,6 +3,7 @@ title = "Projects"
 path = "projects"
 
 [extra]
+images = ["/og/pages/projects.png"]
 no_page_info = true
 +++
 
