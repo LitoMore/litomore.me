@@ -40,6 +40,7 @@ title_separator = "|"
 menu = [
   { url = "about", name = "About" },
   { url = "projects", name = "Projects" },
+  { url = "livestream", name = "Livestream" },
   { url = "friends", name = "Friends" },
   { url = "tags", name = "Tags", zh = true },
 ]
