@@ -1,11 +1,13 @@
 <nav id="navbar">
   {%- for item in config.extra.menu %}
-  {%- if item.zh and current_lang == 'zh' %}
-  <a href="{{ get_url(path=item.url, lang='zh') | safe }}" class="btn">
+    {%- set is_external = item.url is starting_with(pat="https://") or item.url is starting_with(pat="http://") %}
+    {%- if is_external %}
+      {%- set url = item.url %}
+    {%- elif item.zh and current_lang == 'zh' %}
+      {%- set url = get_url(path=item.url, lang='zh') %}
     {%- else %}
-    <a href="{{ get_url(path=item.url) | safe }}" class="btn">
-      {%- endif %}
-      {{ item.name }}
-    </a>
-    {%- endfor %}
+      {%- set url = get_url(path=item.url) %}
+    {%- endif %}
+    <a href="{{ url }}" class="btn"{% if is_external %} rel="noopener nofollow noreferrer external" target="_blank"{% endif %}>{{ item.name }}</a>
+  {%- endfor %}
 </nav>

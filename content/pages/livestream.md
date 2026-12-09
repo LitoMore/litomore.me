@@ -2,6 +2,7 @@
 title = "Livestream"
 description = "Join my open-source livestreams on Bilibili and chat on Discord and QQ."
 path = "livestream"
+draft = true
 
 [extra]
 images = ["/og/pages/livestream.png"]

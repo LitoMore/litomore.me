@@ -40,8 +40,8 @@ title_separator = "|"
 menu = [
   { url = "about", name = "About" },
   { url = "projects", name = "Projects" },
-  { url = "livestream", name = "Livestream" },
   { url = "friends", name = "Friends" },
+  { url = "https://litomore.live", name = "Livestream" },
   { url = "tags", name = "Tags", zh = true },
 ]
 social_links = [
