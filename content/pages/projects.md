@@ -13,6 +13,7 @@ no_page_info = true
 - [Shields.io] - Concise, consistent, and legible badges in SVG and raster format
 - [Simple Icons] - SVG icons for popular brands
 - [Simple Icons CDN] - Colorable and resizable CDN for Simple Icons
+- [Singlepath] - A tool for converting SVG paths to single-path format
 
 ### Games
 
@@ -37,3 +38,4 @@ no_page_info = true
 [Simple Icons 3D]: https://simpleicons.org/3d
 [Simple Icons CDN]: https://cdn.simpleicons.org
 [Simple Icons]: https://simpleicons.org
+[Singlepath]: https://github.com/LitoMore/singlepath
