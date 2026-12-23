@@ -10,13 +10,9 @@ images = ["/og/posts/telling-kitty-how-many-cells-to-use.png"]
 en_url = "/posts/telling-kitty-how-many-cells-to-use/"
 +++
 
-[上一篇][previous]写到最后，我给自己留了个要求。
-
-> 删掉 Go 后面的那个 `B`，Go 得还在。
-
-今天我把这件事试了两遍。第一遍，Go 没了，`B` 还在。第二遍，终于把 `B` 擦掉了。
-
-两遍用的都是没打过补丁的 Kitty。
+写[《终端里的图标该占几格？》][previous]的时候，我就想试试，能不能只删掉 Go 图标后面的字母 B，把 Go 留下来？
+今天我在没打过补丁的 Kitty 里试了两遍。头一回，B 还在，Go 倒是没了。
+第二回我只改了一个数字，Go 还在，B 没了。
 
 <!-- more -->
 

@@ -10,13 +10,9 @@ images = ["/og/posts/telling-kitty-how-many-cells-to-use.png"]
 zh_url = "/zh/posts/telling-kitty-how-many-cells-to-use/"
 +++
 
-I ended [my last post][previous] with one little request.
-
-> I'd like to delete the `B` after Go and still have Go.
-
-I tried it twice today. On my first try I got rid of Go and kept the `B`. On my second try I finally got rid of the `B`.
-
-Both times I was running an unmodified copy of Kitty.
+When I wrote [How Many Cells Should a Terminal Icon Take?][previous], I wanted to see if I could erase the letter B after the Go icon and leave Go intact.
+Today I tried it twice in an unmodified copy of Kitty. On my first try, the B stayed put and Go disappeared.
+I changed one digit and tried again. This time Go stayed put and the B disappeared.
 
 <!-- more -->
 
