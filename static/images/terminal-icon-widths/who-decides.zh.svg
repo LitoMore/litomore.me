@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" role="img" aria-labelledby="title desc">
+<title id="title">谁来决定 Go 占几格？</title>
+<desc id="desc">旧方案中，改过的 Kitty 测量字形并回答应用的查询。新方案中，应用读取字体提供的建议宽度，向原版 Kitty 请求五格。</desc>
+<rect width="1000" height="528" rx="16" fill="#0d1621"/>
+<path d="M36 264H964" stroke="#354b60" stroke-width="2"/>
+<g transform="translate(0 0)">
+<text x="38" y="54" text-anchor="start" fill="#ffc68a" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" font-size="34">Font-Aware</text>
+<text x="962" y="53" text-anchor="end" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="550" font-size="29">Kitty 决定列宽</text>
+<rect x="29" y="91" width="206" height="136" rx="12" fill="#142332" stroke="#354b60" stroke-width="2"/>
+<rect x="397" y="91" width="206" height="136" rx="12" fill="#30261f" stroke="#ffc68a" stroke-width="2"/>
+<rect x="765" y="91" width="206" height="136" rx="12" fill="#142332" stroke="#354b60" stroke-width="2"/>
+<text x="132" y="134" text-anchor="middle" fill="#9fb5ca" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="26">Simple Icons</text>
+<text x="132" y="191" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="41">Fit</text>
+<text x="500" y="143" text-anchor="middle" fill="#ffc68a" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="27">改过的 Kitty</text>
+<text x="500" y="190" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="25">测量字形</text>
+<text x="868" y="143" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="30">应用</text>
+<text x="868" y="190" text-anchor="middle" fill="#9fb5ca" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="25">按 5 格排版</text>
+<text x="316" y="149" text-anchor="middle" fill="#9fb5ca" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="24">轮廓</text>
+<path d="M253 172H376M366 163L379 172l-13 9" stroke="#9fb5ca" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="684" y="111" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="23">几格？</text>
+<path d="M747 133H624M634 124L621 133l13 9" stroke="#9fb5ca" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="684" y="181" text-anchor="middle" fill="#ffc68a" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="600" font-size="24">5 格</text>
+<path d="M621 204H744M734 195L747 204l-13 9" stroke="#ffc68a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g transform="translate(0 264)">
+<text x="38" y="54" text-anchor="start" fill="#65efdb" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" font-size="34">Font-Provided</text>
+<text x="962" y="53" text-anchor="end" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="550" font-size="29">应用决定列宽</text>
+<rect x="29" y="91" width="206" height="136" rx="12" fill="#142332" stroke="#354b60" stroke-width="2"/>
+<rect x="397" y="91" width="206" height="136" rx="12" fill="#103034" stroke="#65efdb" stroke-width="2"/>
+<rect x="765" y="91" width="206" height="136" rx="12" fill="#142332" stroke="#354b60" stroke-width="2"/>
+<text x="132" y="134" text-anchor="middle" fill="#9fb5ca" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="26">Simple Icons</text>
+<text x="132" y="191" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="41">Code</text>
+<text x="500" y="143" text-anchor="middle" fill="#65efdb" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="30">应用</text>
+<text x="500" y="190" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="25">选用 5 格</text>
+<text x="868" y="143" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="28">原版 Kitty</text>
+<text x="868" y="190" text-anchor="middle" fill="#9fb5ca" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="25">绘制图标</text>
+<text x="316" y="136" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="24">hmtx</text>
+<path d="M253 159H376M366 150L379 159l-13 9" stroke="#9fb5ca" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="316" y="203" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="22">建议 5 格</text>
+<text x="684" y="136" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="24">OSC 66</text>
+<path d="M621 159H744M734 150L747 159l-13 9" stroke="#65efdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="684" y="204" text-anchor="middle" fill="#65efdb" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="28">w=5</text>
+</g>
+</svg>

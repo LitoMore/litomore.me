@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">Simple Icons Code · 1⁄2 em</title>
+<desc id="desc">Each grid cell is 600 font units wide. Bluetooth spans one cell, GitHub two, and Go five.</desc>
+<rect width="1000" height="420" rx="16" fill="#0d1621"/>
+<!-- Outlines and advances from Simple Icons Code 16.41.0. Units per em: 1200. -->
+<text x="126" y="55" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="33">Bluetooth</text>
+<rect x="84" y="103" width="84" height="168" fill="#103034" stroke="#438f90" stroke-width="2"/>
+<path d="M84 93v9M84 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M168 93v9M168 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path transform="translate(84 271) scale(0.14 -0.14)" fill="#65efdb" d="M300 1007Q205 1007 143 973Q74 935 38 849Q0 755 0.0 600.0Q0 445 38 351Q74 265 143 227Q205 193 300.0 193.0Q395 193 457 227Q526 265 562 351Q600 445 600.0 600.0Q600 755 562 849Q526 935 457 973Q395 1007 300 1007ZM274 950 484 739 345 600 484 461 274 250V528L158 412L116 454L261 600L116 746L158 788L274 672ZM333 806V671L400 739ZM333 529V394L400 461Z"/>
+<text x="126" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">1</text>
+<text x="126" y="377" text-anchor="middle" fill="#ffc68a" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="25">600 ÷ 600 = 1</text>
+<text x="378" y="55" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="33">GitHub</text>
+<rect x="294" y="103" width="168" height="168" fill="#103034" stroke="#438f90" stroke-width="2"/>
+<path d="M294 93v9M294 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M378 103v168" stroke="#407075" stroke-width="2"/>
+<path d="M378 93v9M378 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M462 93v9M462 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path transform="translate(294 271) scale(0.14 -0.14)" fill="#65efdb" d="M600 1185Q478 1185 366 1138Q259 1092 176.0 1009.0Q93 926 47 819Q0 707 0 585Q0 455 53 337Q105 224 198.0 139.5Q291 55 410 16Q431 12 442 22Q451 31 451 45L450 147Q404 137 365 141Q333 145 307 159Q287 171 271 188Q261 201 253 215L248 227Q239 251 226 270Q216 285 205 297Q196 305 188 311L182 315Q148 338 163 347Q171 352 186 351Q207 350 226 340Q241 332 254 319Q264 310 272 299L278 290Q313 230 372 225Q411 221 453 240Q456 267 467 289Q477 308 491 320Q413 329 360 352Q294 383 258 441Q217 509 217 616Q217 710 279 777Q269 800 267 832Q263 883 284 936L294 938Q307 938 324 935Q347 930 375 917Q410 901 449 875Q520 895 599.0 895.0Q678 895 749 875Q788 901 823 917Q851 930 874 935Q891 938 904 938L913 936Q934 883 931 832Q929 801 919 777Q981 710 981 616Q981 508 940 441Q904 383 838 353Q785 329 707 320Q725 305 735 279Q748 249 748 209L747 45Q747 31 756 23Q767 13 788 17Q908 56 1001.5 140.0Q1095 224 1147 338Q1200 455 1200 585Q1200 707 1153 819Q1107 926 1024.0 1009.0Q941 1092 834 1138Q722 1185 600 1185Z"/>
+<text x="336" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">1</text>
+<text x="420" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">2</text>
+<text x="378" y="377" text-anchor="middle" fill="#ffc68a" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="25">1,200 ÷ 600 = 2</text>
+<text x="734" y="55" text-anchor="middle" fill="#e5eef7" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="650" font-size="33">Go</text>
+<rect x="524" y="103" width="420" height="168" fill="#103034" stroke="#438f90" stroke-width="2"/>
+<path d="M524 93v9M524 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M608 103v168" stroke="#407075" stroke-width="2"/>
+<path d="M608 93v9M608 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M692 103v168" stroke="#407075" stroke-width="2"/>
+<path d="M692 93v9M692 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M776 103v168" stroke="#407075" stroke-width="2"/>
+<path d="M776 93v9M776 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M860 103v168" stroke="#407075" stroke-width="2"/>
+<path d="M860 93v9M860 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path d="M944 93v9M944 272v9" stroke="#7bb7b9" stroke-width="2"/>
+<path transform="translate(524 271) scale(0.14 -0.14)" fill="#65efdb" d="M226 821Q217 821 222 828L253 868Q255 871 259.5 873.0Q264 875 269 875H790Q794 875 795.5 872.5Q797 870 795 866L770 828Q768 825 763.0 822.5Q758 820 755 820ZM6 687Q2 687 0.5 689.0Q-1 691 2 694L32 733Q34 737 39.0 739.0Q44 741 48 741H714Q719 741 721.0 738.0Q723 735 722 732L710 697Q708 688 697 688ZM359 552Q355 552 354.0 555.0Q353 558 355 561L375 598Q378 601 382.0 603.5Q386 606 390 606H682Q691 606 691 596L688 561Q688 557 684.5 554.0Q681 551 678 551ZM1875 847Q1824 834 1738 812L1628 782Q1616 779 1611.5 779.0Q1607 779 1602.0 783.0Q1597 787 1588 798Q1569 819 1557 829Q1540 843 1519 853Q1452 886 1384 880Q1319 873 1255 831Q1180 783 1142.5 712.5Q1105 642 1106 554Q1106 496 1131.5 446.5Q1157 397 1201.5 364.5Q1246 332 1303 324Q1376 315 1438.5 339.5Q1501 364 1551 421Q1561 433 1579 459L1591 475H1309Q1287 475 1280.0 487.0Q1273 499 1281 519Q1296 555 1318 601Q1341 651 1355 678Q1360 689 1370.0 695.5Q1380 702 1392 701H1924L1921 662Q1919 610 1915 583Q1904 505 1873.5 432.5Q1843 360 1795 297Q1633 82 1379 48Q1154 19 986 145Q825 267 801 469Q787 586 819 696Q851 801 925 897Q1003 999 1105.5 1063.0Q1208 1127 1334 1150Q1441 1169 1534 1153Q1635 1136 1721 1078Q1833 1004 1890 872Q1897 863 1893.0 857.0Q1889 851 1875 847ZM2359 40Q2147 44 2002 168Q1939 222 1898.0 295.0Q1857 368 1845 450Q1807 687 1963 891Q2042 995 2142 1054Q2240 1112 2372 1135Q2490 1156 2588 1140Q2697 1123 2788 1061Q2967 939 2994 735Q3013 588 2971.0 465.5Q2929 343 2826 240Q2684 95 2476 53Q2450 48 2399 44ZM2706 630Q2706 635 2706 645Q2704 667 2702 678Q2689 749 2644 800Q2601 849 2537.0 868.5Q2473 888 2404 872Q2302 849 2237.5 785.0Q2173 721 2149 618Q2136 562 2148.5 507.0Q2161 452 2196.0 408.5Q2231 365 2283 342Q2402 290 2521 351Q2696 441 2707 630Z"/>
+<text x="566" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">1</text>
+<text x="650" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">2</text>
+<text x="734" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">3</text>
+<text x="818" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">4</text>
+<text x="902" y="318" text-anchor="middle" fill="#9fb5ca" font-family="Menlo,Consolas,monospace" font-weight="500" font-size="25">5</text>
+<text x="734" y="377" text-anchor="middle" fill="#ffc68a" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="25">3,000 ÷ 600 = 5</text>
+</svg>
